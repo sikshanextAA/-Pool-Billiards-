@@ -1,0 +1,59 @@
+/* --- Global & Cosmic Theme --- */
+body {
+    background: #0d021a url('https://www.transparenttextures.com/patterns/stardust.png');
+    color: #e0e0ff;
+    font-family: 'Orbitron', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-transform: uppercase;
+    overflow: hidden;
+}
+
+.game-wrapper { text-align: center; }
+header h1 { font-size: 3em; color: #fff; text-shadow: 0 0 10px #fff, 0 0 20px #f0f; margin: 0; }
+header p { color: #ff00ff; letter-spacing: 2px; }
+
+/* --- Game Arena Visuals --- */
+#game-arena {
+    width: 400px;
+    height: 800px;
+    background-color: #0c1445;
+    border: 4px solid #00ffcc;
+    box-shadow: 0 0 20px #00ffcc, 0 0 35px #00ffcc inset;
+    position: relative;
+    margin: 10px auto;
+}
+
+.ball, .cue-ball {
+    position: absolute;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor, 2px 2px 5px rgba(0,0,0,0.5) inset;
+}
+
+.ball { width: 30px; height: 30px; }
+.cue-ball { width: 30px; height: 30px; background-color: white; color: white; cursor: pointer; z-index: 10; }
+.eight-ball { background-color: #111; color: #111; }
+.red-ball { background-color: #ff3300; color: #ff3300; }
+.blue-ball { background-color: #00aaff; color: #00aaff; }
+
+.pocket {
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, #200a3d, #000);
+    border-radius: 50%;
+    box-shadow: 0 0 15px #7d00f0 inset;
+    position: absolute;
+}
+.top-left { top: -20px; left: -20px; } .top-middle { top: -20px; left: 50%; transform: translateX(-50%); } .top-right { top: -20px; right: -20px; }
+.bottom-left { bottom: -20px; left: -20px; } .bottom-middle { bottom: -20px; left: 50%; transform: translateX(-50%); } .bottom-right { bottom: -20px; right: -20px; }
+
+#aim-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+
+/* --- HUD & Button --- */
+.hud { display: flex; justify-content: space-around; font-size: 1.5em; margin-top: 10px; }
+#message-display { font-size: 1.5em; color: #ffff00; text-shadow: 0 0 10px #ffff00; min-height: 1.5em; margin-top: 10px; }
+#play-button { background: transparent; border: 2px solid #ff00ff; color: #ff00ff; padding: 15px 30px; font-size: 1.2em; font-family: 'Orbitron', sans-serif; cursor: pointer; text-transform: uppercase; box-shadow: 0 0 10px #ff00ff; transition: all 0.3s ease; }
+#play-button:hover:not(:disabled) { background: #ff00ff; color: #0d021a; }

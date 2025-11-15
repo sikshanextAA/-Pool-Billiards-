@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOID POOL // Rift Run //</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display.swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-wrapper">
+        <header>
+            <h1>VOID POOL</h1>
+            <p>// Pot the 8-Ball last to win //</p>
+        </header>
+        
+        <div class="hud">
+            <div id="balls-display">BALLS LEFT: 7</div>
+            <div id="timer-display">TIME: 90</div>
+        </div>
+
+        <div id="game-arena">
+            <!-- Pockets -->
+            <div class="pocket top-left"></div> <div class="pocket top-middle"></div> <div class="pocket top-right"></div>
+            <div class="pocket bottom-left"></div> <div class="pocket bottom-middle"></div> <div class="pocket bottom-right"></div>
+            
+            <canvas id="aim-canvas"></canvas>
+        </div>
+        
+        <button id="play-button">START RUN</button>
+        <div id="message-display"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
